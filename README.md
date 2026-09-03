@@ -1,4 +1,4 @@
-# Chanui Jung
+# Chaneui Jung
 
 Chemical & Biological Engineering undergraduate at Sogang University, Seoul. I build research workflows on Claude Code and use them daily: for a review paper, for a wet-lab project, for a paper-reading app, and for an experimental trading system. Everything below is public, documented in English and Korean, and was written with Claude Code as the pair programmer.
 
@@ -34,6 +34,3 @@ Skills are stateless and models forget between sessions, so most of the work is 
 | Trading system | 195 commits, 23 test suites, 10 personas (7 + 3 controls), paper trading since Aug 2026 |
 | Harness | 20+ hooks, 187 skills installed with project scoping, 160 lessons, 4 hard rules |
 
-## Contact
-
-steven0224@sogang.ac.kr
