@@ -19,6 +19,7 @@ Chemical & Biological Engineering undergraduate at Sogang University, Seoul. I b
 | Repository | What it is |
 |---|---|
 | [process-lab](https://github.com/steven0224-glitch/process-lab) | A Korean-language virtual lab for chemical engineering students: level control, reactor and membrane experiments plus 79 calculation lessons, all in the browser |
+| [claudex-workbench](https://github.com/steven0224-glitch/claudex-workbench) | A local macOS workbench that connects the Claude Code and Codex CLIs: one takes the job, the other reviews it, with requests, activity and results on one screen |
 | [chan-mods](https://github.com/steven0224-glitch/chan-mods) | Three Claude Code mods I use every day: open-work board, model-tier guard, lesson recall |
 | [toefl-2026-study](https://github.com/steven0224-glitch/toefl-2026-study) | Offline study app for the 2026 TOEFL iBT ([open the app](https://steven0224-glitch.github.io/toefl-2026-study/)) |
 | [energy-house](https://github.com/steven0224-glitch/energy-house) | A 3D web app on household resources and energy for a 5th-grade science class ([open the app](https://steven0224-glitch.github.io/energy-house/)) |
