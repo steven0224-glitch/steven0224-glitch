@@ -1,10 +1,10 @@
 # Chaneui Jung
 
-Chemical & Biological Engineering undergraduate at Sogang University, Seoul. I build research workflows on Claude Code and use them daily: for a review paper, for a wet-lab project, for a paper-reading app, and for an experimental trading system. Everything below is public, documented in English and Korean, and was written with Claude Code as the pair programmer.
+Chemical & Biological Engineering undergraduate at Sogang University, Seoul. I build research workflows on Claude Code and use them daily: for a review paper, for a wet-lab project, for a paper-reading app, and for an experimental trading system. The five main repositories are documented in English and Korean, and everything below was written with Claude Code as the pair programmer.
 
-한국어 소개는 각 저장소의 `README.ko.md`에 있습니다.
+주요 저장소의 한국어 소개는 각 저장소의 `README.ko.md`에 있습니다.
 
-## Five repositories
+## Main repositories
 
 | Repository | What it is | What Claude Code did |
 |---|---|---|
@@ -13,6 +13,15 @@ Chemical & Biological Engineering undergraduate at Sogang University, Seoul. I b
 | [lab-research-workflow](https://github.com/steven0224-glitch/lab-research-workflow) | How a patent-pending polymer project was run from 525 references to approved run sheets, chemistry withheld | Literature harvest, drafting, five audit rounds, cross-model review, meta-review, decision ledger |
 | [achird](https://github.com/steven0224-glitch/achird) | A local paper-reading app on the Claude Code CLI: summaries, evidence highlighting, mind maps, reference verification, citation graph, Zotero and Obsidian integration, 232 tests | Wrote most of the 14k lines with me; each feature went through spec, implementation, and regression test |
 | [ustrade-showcase](https://github.com/steven0224-glitch/ustrade-showcase) | An experimental trading framework: 7 strategy personas, three backtest engines, paper/live broker abstraction, kill switch, five "desks" with their own memory. Paper trading only, no real capital | 195 commits of pair programming, dual-team code reviews, and a house rulebook compiled from the code |
+
+## Also here
+
+| Repository | What it is |
+|---|---|
+| [process-lab](https://github.com/steven0224-glitch/process-lab) | A Korean-language virtual lab for chemical engineering students: level control, reactor and membrane experiments plus 79 calculation lessons, all in the browser |
+| [chan-mods](https://github.com/steven0224-glitch/chan-mods) | Three Claude Code mods I use every day: open-work board, model-tier guard, lesson recall |
+| [toefl-2026-study](https://github.com/steven0224-glitch/toefl-2026-study) | Offline study app for the 2026 TOEFL iBT ([open the app](https://steven0224-glitch.github.io/toefl-2026-study/)) |
+| [energy-house](https://github.com/steven0224-glitch/energy-house) | A 3D web app on household resources and energy for a 5th-grade science class ([open the app](https://steven0224-glitch.github.io/energy-house/)) |
 
 ## How I work with Claude
 
